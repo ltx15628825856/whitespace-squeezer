@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "entry": "whitespace-squeezer",
+  "runtime": "node22",
+  "command": "node main.ts",
+  "agent_model": "Muse",
+  "human_in_the_loop": "minor",
+  "notes": "Built by Muse agent; human approved entering free contests and creating public repositories containing only entry code."
+}
